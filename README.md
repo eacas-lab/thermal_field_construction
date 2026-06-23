@@ -133,7 +133,8 @@ The HotSpot floorplan format (`.flp`) originates from:
 
 ## License
 
-> **License TBD** — see [`LICENSE`](LICENSE).
+The code and original content in this repository are licensed under the **MIT License** —
+see [`LICENSE`](LICENSE).
 
 Note: NeuroSim is licensed **CC BY-NC 4.0** and is **not included** in this repository.
 The derived `.flp` and `.ptrace` files extracted from NeuroSim are included here for
