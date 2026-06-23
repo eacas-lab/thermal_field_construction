@@ -1,0 +1,29 @@
+{
+  "label": "steady-state",
+  "flp": "/Users/dal574571/Documents/Repos/pnf-applications/cim_thermal_twin/cim.flp",
+  "ptrace": "/Users/dal574571/Documents/Repos/pnf-applications/cim_thermal_twin/cim_steady.ptrace",
+  "chip_Lx_mm": 9.827983072630001,
+  "chip_Ly_mm": 9.313809778934,
+  "N": 64,
+  "t_chip_um": 150.0,
+  "k_si": 130.0,
+  "H_eff": 2637.3646405988807,
+  "gamma": 17582430.937325872,
+  "T_amb_K": 318.15,
+  "total_power_mW": 54.677011700000016,
+  "Q_grid_check_mW": 54.67701170000001,
+  "T_min_K": 318.20915295374607,
+  "T_max_K": 318.82183850240693,
+  "DT_max_K": 0.6718385024069562,
+  "hotspot_grid": [
+    14,
+    0
+  ],
+  "hotspot_mm": [
+    2.1499,
+    0.0
+  ],
+  "solve_ms": 2.046,
+  "npy_out": "/Users/dal574571/Documents/Repos/pnf-applications/cim_thermal_twin/results/cim_T_steady_state.npy",
+  "fig_out": "/Users/dal574571/Documents/Repos/pnf-applications/cim_thermal_twin/results/cim_T_steady_state.png"
+}

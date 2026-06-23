@@ -1,0 +1,85 @@
+{
+  "CHIP_LAT_ms": 1.2999,
+  "dt_us": 20.0,
+  "N_STEPS": 65,
+  "n_tiles": 47,
+  "n_layers": 8,
+  "layers": [
+    {
+      "layer": 0,
+      "n_tiles": 1,
+      "lat_us": 376.99121595748886,
+      "t_start_us": 0.0,
+      "t_end_us": 376.99121595748886,
+      "peak_mW_per_tile": 4.378209999999999,
+      "steady_mW_per_tile": 1.2806300000000002
+    },
+    {
+      "layer": 1,
+      "n_tiles": 1,
+      "lat_us": 533.7147394247052,
+      "t_start_us": 376.99121595748886,
+      "t_end_us": 910.7059553821941,
+      "peak_mW_per_tile": 39.055800000000005,
+      "steady_mW_per_tile": 16.173
+    },
+    {
+      "layer": 2,
+      "n_tiles": 2,
+      "lat_us": 110.85377481137418,
+      "t_start_us": 910.7059553821941,
+      "t_end_us": 1021.5597301935682,
+      "peak_mW_per_tile": 40.7669,
+      "steady_mW_per_tile": 3.5063400000000002
+    },
+    {
+      "layer": 3,
+      "n_tiles": 2,
+      "lat_us": 180.00462322466515,
+      "t_start_us": 1021.5597301935682,
+      "t_end_us": 1201.5643534182332,
+      "peak_mW_per_tile": 49.0467,
+      "steady_mW_per_tile": 6.84998
+    },
+    {
+      "layer": 4,
+      "n_tiles": 4,
+      "lat_us": 32.893230677770134,
+      "t_start_us": 1201.5643534182332,
+      "t_end_us": 1234.4575840960033,
+      "peak_mW_per_tile": 50.0167,
+      "steady_mW_per_tile": 1.27649
+    },
+    {
+      "layer": 5,
+      "n_tiles": 4,
+      "lat_us": 56.81103483679243,
+      "t_start_us": 1234.4575840960033,
+      "t_end_us": 1291.2686189327958,
+      "peak_mW_per_tile": 56.7179,
+      "steady_mW_per_tile": 2.5000500000000003
+    },
+    {
+      "layer": 6,
+      "n_tiles": 32,
+      "lat_us": 3.3203181172180294,
+      "t_start_us": 1291.2686189327958,
+      "t_end_us": 1294.588937050014,
+      "peak_mW_per_tile": 16.8268,
+      "steady_mW_per_tile": 0.0433488
+    },
+    {
+      "layer": 7,
+      "n_tiles": 1,
+      "lat_us": 5.311062949986457,
+      "t_start_us": 1294.588937050014,
+      "t_end_us": 1299.9000000000003,
+      "peak_mW_per_tile": 4.2274,
+      "steady_mW_per_tile": 0.0174201
+    }
+  ],
+  "energy_check": {
+    "max_rel_err_pct": 0.8496607428749445,
+    "mean_rel_err_pct": 0.8496607284263509
+  }
+}

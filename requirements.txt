@@ -1,0 +1,8 @@
+numpy
+scipy
+scikit-fem
+matplotlib
+# torch and torchvision are required only for generate_resnet18_records.py
+# (ResNet18 pretrained weight extraction); skip if not reproducing that step
+torch
+torchvision

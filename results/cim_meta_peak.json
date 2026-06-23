@@ -1,0 +1,29 @@
+{
+  "label": "peak",
+  "flp": "/Users/dal574571/Documents/Repos/pnf-applications/cim_thermal_twin/cim.flp",
+  "ptrace": "/Users/dal574571/Documents/Repos/pnf-applications/cim_thermal_twin/cim.ptrace",
+  "chip_Lx_mm": 9.827983072630001,
+  "chip_Ly_mm": 9.313809778934,
+  "N": 64,
+  "t_chip_um": 150.0,
+  "k_si": 130.0,
+  "H_eff": 2637.3646405988807,
+  "gamma": 17582430.937325872,
+  "T_amb_K": 318.15,
+  "total_power_mW": 1192.6846100000002,
+  "Q_grid_check_mW": 1192.6846099999998,
+  "T_min_K": 320.86762396049545,
+  "T_max_K": 325.6325296922951,
+  "DT_max_K": 7.482529692295145,
+  "hotspot_grid": [
+    63,
+    0
+  ],
+  "hotspot_mm": [
+    9.6744,
+    0.0
+  ],
+  "solve_ms": 2.001,
+  "npy_out": "/Users/dal574571/Documents/Repos/pnf-applications/cim_thermal_twin/results/cim_T_peak.npy",
+  "fig_out": "/Users/dal574571/Documents/Repos/pnf-applications/cim_thermal_twin/results/cim_T_peak.png"
+}

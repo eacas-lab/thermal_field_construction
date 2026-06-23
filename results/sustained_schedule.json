@@ -1,0 +1,14 @@
+{
+  "DT_us": 200.0,
+  "TOTAL_TIME_ms": 400.0,
+  "N_STEPS": 2000,
+  "CHIP_LAT_ms": 1.2999,
+  "n_inferences": 307.7159781521655,
+  "tau_ms": 92.72324207109634,
+  "tau_multiples": 4.31391300676584,
+  "expected_frac_ss_pct": 98.66189132655026,
+  "energy_check": {
+    "max_rel_err_pct": 1.0803587947939242,
+    "mean_rel_err_pct": 1.0641745552286188
+  }
+}

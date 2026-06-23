@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Matplotlib cache
+.mpl_cache/
+
+# Test caches
+.pytest_cache/
+
+# Claude Code files — intentionally excluded from public distribution
+CLAUDE.md
+.claude/
+
+# NeuroSim tool tree — not redistributed; clone from official repo (CC BY-NC 4.0)
+# See generate_resnet18_records.py and README for instructions
+external/
+layer_record_*/
+
+# Large generated files (regenerable from scripts)
+*.pptx
+*.pdf
